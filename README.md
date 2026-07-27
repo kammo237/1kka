@@ -73,16 +73,11 @@ A modern e-commerce storefront built using Next.js and Shopify's Storefront API.
 
 - Data Structures and Algorithms
 - Advanced C++
+- Java
 - Windows internals
 - Reverse engineering
 - Malware development
 - AI red teaming
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kammo237&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kammo237&layout=compact&theme=github_dark)
 
 ## 🤝 Connect With Me
 
