@@ -16,6 +16,7 @@ I am particularly interested in:
 - Malware analysis
 - AI security
 - Security-focused software engineering
+- Data structure & Algorithms
 
 ## 🛠️ Technical Skills
 
